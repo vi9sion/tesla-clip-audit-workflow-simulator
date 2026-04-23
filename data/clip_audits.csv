@@ -1,0 +1,81 @@
+audit_id,audit_date,auditor,operator,route,scenario_type,clip_id,session_id,video_quality,metadata_complete,scenario_useful,duplicate_clip,audit_status,recollection_required,failure_reason,review_notes
+AUD-3000,2026-04-22,C. Patel,M. Chen,Airport Pickup Loop,Lane ambiguity,CLIP-70000,SES-5035,Good,True,False,False,Needs Review,1,Insufficient scenario value,Audit completed for needs review decision.
+AUD-3001,2026-03-30,B. Rivera,K. Singh,Midtown Dense Traffic,Double-parked obstruction,CLIP-70001,SES-5093,Good,False,True,False,Fail,1,Truncated clip,Audit completed for fail decision.
+AUD-3002,2026-04-09,B. Rivera,S. Brown,Airport Pickup Loop,Pedestrian crossing,CLIP-70002,SES-5043,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3003,2026-03-22,C. Patel,O. Jackson,Harlem Uptown Loop,Pedestrian crossing,CLIP-70003,SES-5025,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3004,2026-03-21,A. Green,R. Diaz,Airport Pickup Loop,Double-parked obstruction,CLIP-70004,SES-5033,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3005,2026-04-22,A. Green,K. Singh,Airport Pickup Loop,Lane ambiguity,CLIP-70005,SES-5057,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3006,2026-03-21,C. Patel,S. Brown,Queens Night Route,Lane ambiguity,CLIP-70006,SES-5089,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3007,2026-03-23,A. Green,M. Chen,Midtown Dense Traffic,Construction detour,CLIP-70007,SES-5062,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3008,2026-04-12,B. Rivera,O. Jackson,Queens Night Route,Unprotected left turn,CLIP-70008,SES-5099,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3009,2026-04-23,D. Kim,M. Chen,Harlem Uptown Loop,Night glare,CLIP-70009,SES-5003,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3010,2026-03-27,B. Rivera,K. Singh,Midtown Dense Traffic,Lane ambiguity,CLIP-70010,SES-5044,Good,False,True,False,Fail,1,Duplicate capture,Audit completed for fail decision.
+AUD-3011,2026-04-10,D. Kim,O. Jackson,Airport Pickup Loop,Double-parked obstruction,CLIP-70011,SES-5057,Poor,True,True,False,Fail,1,Poor visibility,Audit completed for fail decision.
+AUD-3012,2026-03-29,A. Green,O. Jackson,Queens Night Route,Construction detour,CLIP-70012,SES-5027,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3013,2026-04-21,B. Rivera,S. Brown,Brooklyn Construction Route,Cyclist interaction,CLIP-70013,SES-5099,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3014,2026-03-24,C. Patel,R. Diaz,Queens Night Route,Cyclist interaction,CLIP-70014,SES-5030,Poor,True,True,False,Needs Review,0,Poor visibility,Audit completed for needs review decision.
+AUD-3015,2026-03-31,B. Rivera,K. Singh,Brooklyn Construction Route,Pedestrian crossing,CLIP-70015,SES-5002,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3016,2026-03-09,D. Kim,S. Brown,Harlem Uptown Loop,Cyclist interaction,CLIP-70016,SES-5088,Good,True,False,False,Fail,1,Missing metadata,Audit completed for fail decision.
+AUD-3017,2026-03-31,A. Green,K. Singh,Harlem Uptown Loop,Unprotected left turn,CLIP-70017,SES-5082,Good,False,False,False,Needs Review,1,Duplicate capture,Audit completed for needs review decision.
+AUD-3018,2026-03-20,D. Kim,M. Chen,Airport Pickup Loop,Night glare,CLIP-70018,SES-5018,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3019,2026-04-05,B. Rivera,S. Brown,Harlem Uptown Loop,Construction detour,CLIP-70019,SES-5072,Fair,True,False,False,Fail,1,Missing metadata,Audit completed for fail decision.
+AUD-3020,2026-04-08,C. Patel,R. Diaz,Airport Pickup Loop,Cyclist interaction,CLIP-70020,SES-5035,Poor,True,True,False,Needs Review,0,Missing metadata,Audit completed for needs review decision.
+AUD-3021,2026-03-28,B. Rivera,M. Chen,Midtown Dense Traffic,Pedestrian crossing,CLIP-70021,SES-5029,Good,True,False,False,Needs Review,1,Poor visibility,Audit completed for needs review decision.
+AUD-3022,2026-04-15,D. Kim,O. Jackson,Midtown Dense Traffic,Pedestrian crossing,CLIP-70022,SES-5011,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3023,2026-03-11,C. Patel,O. Jackson,Brooklyn Construction Route,Night glare,CLIP-70023,SES-5034,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3024,2026-04-14,C. Patel,S. Brown,Queens Night Route,Cyclist interaction,CLIP-70024,SES-5081,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3025,2026-04-05,B. Rivera,R. Diaz,Midtown Dense Traffic,Cyclist interaction,CLIP-70025,SES-5060,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3026,2026-03-19,A. Green,R. Diaz,Midtown Dense Traffic,Pedestrian crossing,CLIP-70026,SES-5057,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3027,2026-03-18,B. Rivera,K. Singh,Airport Pickup Loop,Double-parked obstruction,CLIP-70027,SES-5059,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3028,2026-03-17,D. Kim,O. Jackson,Brooklyn Construction Route,Pedestrian crossing,CLIP-70028,SES-5003,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3029,2026-03-21,A. Green,R. Diaz,Queens Night Route,Construction detour,CLIP-70029,SES-5085,Poor,True,True,False,Fail,1,Insufficient scenario value,Audit completed for fail decision.
+AUD-3030,2026-03-27,D. Kim,R. Diaz,Harlem Uptown Loop,Double-parked obstruction,CLIP-70030,SES-5084,Good,True,False,False,Needs Review,1,Duplicate capture,Audit completed for needs review decision.
+AUD-3031,2026-04-01,D. Kim,S. Brown,Queens Night Route,Unprotected left turn,CLIP-70031,SES-5030,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3032,2026-04-17,D. Kim,S. Brown,Queens Night Route,Night glare,CLIP-70032,SES-5052,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3033,2026-04-12,D. Kim,M. Chen,Harlem Uptown Loop,Pedestrian crossing,CLIP-70033,SES-5071,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3034,2026-04-05,B. Rivera,K. Singh,Brooklyn Construction Route,Pedestrian crossing,CLIP-70034,SES-5087,Poor,True,False,False,Fail,1,Truncated clip,Audit completed for fail decision.
+AUD-3035,2026-04-09,C. Patel,O. Jackson,Harlem Uptown Loop,Construction detour,CLIP-70035,SES-5097,Fair,True,False,False,Needs Review,1,Bad timestamp,Audit completed for needs review decision.
+AUD-3036,2026-04-01,C. Patel,O. Jackson,Brooklyn Construction Route,Double-parked obstruction,CLIP-70036,SES-5061,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3037,2026-03-17,C. Patel,O. Jackson,Harlem Uptown Loop,Lane ambiguity,CLIP-70037,SES-5050,Fair,True,True,True,Fail,1,Bad timestamp,Audit completed for fail decision.
+AUD-3038,2026-03-24,C. Patel,K. Singh,Brooklyn Construction Route,Lane ambiguity,CLIP-70038,SES-5030,Good,False,True,False,Fail,1,Bad timestamp,Audit completed for fail decision.
+AUD-3039,2026-04-04,D. Kim,M. Chen,Harlem Uptown Loop,Night glare,CLIP-70039,SES-5062,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3040,2026-03-13,B. Rivera,S. Brown,Queens Night Route,Construction detour,CLIP-70040,SES-5040,Good,False,True,False,Fail,1,Insufficient scenario value,Audit completed for fail decision.
+AUD-3041,2026-03-17,D. Kim,M. Chen,Queens Night Route,Construction detour,CLIP-70041,SES-5021,Good,True,True,False,Needs Review,0,Missing metadata,Audit completed for needs review decision.
+AUD-3042,2026-04-14,C. Patel,K. Singh,Midtown Dense Traffic,Double-parked obstruction,CLIP-70042,SES-5099,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3043,2026-03-31,C. Patel,O. Jackson,Queens Night Route,Construction detour,CLIP-70043,SES-5052,Poor,True,True,False,Fail,1,Duplicate capture,Audit completed for fail decision.
+AUD-3044,2026-04-22,D. Kim,S. Brown,Brooklyn Construction Route,Cyclist interaction,CLIP-70044,SES-5021,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3045,2026-04-19,B. Rivera,R. Diaz,Queens Night Route,Construction detour,CLIP-70045,SES-5099,Poor,True,True,False,Needs Review,0,Missing metadata,Audit completed for needs review decision.
+AUD-3046,2026-04-03,D. Kim,S. Brown,Queens Night Route,Lane ambiguity,CLIP-70046,SES-5047,Good,False,True,False,Fail,1,Truncated clip,Audit completed for fail decision.
+AUD-3047,2026-03-30,A. Green,K. Singh,Harlem Uptown Loop,Double-parked obstruction,CLIP-70047,SES-5088,Good,True,False,False,Fail,1,Duplicate capture,Audit completed for fail decision.
+AUD-3048,2026-04-12,D. Kim,R. Diaz,Queens Night Route,Lane ambiguity,CLIP-70048,SES-5017,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3049,2026-03-21,D. Kim,O. Jackson,Harlem Uptown Loop,Night glare,CLIP-70049,SES-5093,Fair,True,False,True,Fail,1,Insufficient scenario value,Audit completed for fail decision.
+AUD-3050,2026-04-02,B. Rivera,M. Chen,Midtown Dense Traffic,Double-parked obstruction,CLIP-70050,SES-5064,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3051,2026-03-25,A. Green,R. Diaz,Midtown Dense Traffic,Night glare,CLIP-70051,SES-5036,Good,True,True,False,Needs Review,0,Truncated clip,Audit completed for needs review decision.
+AUD-3052,2026-04-12,A. Green,O. Jackson,Brooklyn Construction Route,Unprotected left turn,CLIP-70052,SES-5079,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3053,2026-04-02,B. Rivera,R. Diaz,Midtown Dense Traffic,Lane ambiguity,CLIP-70053,SES-5037,Good,False,True,False,Fail,1,Poor visibility,Audit completed for fail decision.
+AUD-3054,2026-03-28,C. Patel,K. Singh,Midtown Dense Traffic,Unprotected left turn,CLIP-70054,SES-5087,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3055,2026-03-26,A. Green,R. Diaz,Airport Pickup Loop,Night glare,CLIP-70055,SES-5008,Good,True,True,False,Needs Review,0,Truncated clip,Audit completed for needs review decision.
+AUD-3056,2026-04-10,A. Green,M. Chen,Airport Pickup Loop,Lane ambiguity,CLIP-70056,SES-5083,Fair,True,True,False,Needs Review,0,Missing metadata,Audit completed for needs review decision.
+AUD-3057,2026-03-17,C. Patel,S. Brown,Midtown Dense Traffic,Night glare,CLIP-70057,SES-5097,Fair,False,True,True,Fail,1,Truncated clip,Audit completed for fail decision.
+AUD-3058,2026-04-14,A. Green,R. Diaz,Harlem Uptown Loop,Lane ambiguity,CLIP-70058,SES-5048,Good,False,False,False,Needs Review,1,Bad timestamp,Audit completed for needs review decision.
+AUD-3059,2026-03-16,D. Kim,K. Singh,Airport Pickup Loop,Lane ambiguity,CLIP-70059,SES-5062,Fair,True,False,True,Needs Review,1,Duplicate capture,Audit completed for needs review decision.
+AUD-3060,2026-04-08,A. Green,M. Chen,Midtown Dense Traffic,Unprotected left turn,CLIP-70060,SES-5046,Good,True,False,True,Fail,1,Missing metadata,Audit completed for fail decision.
+AUD-3061,2026-03-13,B. Rivera,M. Chen,Airport Pickup Loop,Lane ambiguity,CLIP-70061,SES-5065,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3062,2026-04-05,C. Patel,R. Diaz,Brooklyn Construction Route,Double-parked obstruction,CLIP-70062,SES-5044,Good,False,True,True,Fail,1,Missing metadata,Audit completed for fail decision.
+AUD-3063,2026-04-23,A. Green,R. Diaz,Midtown Dense Traffic,Construction detour,CLIP-70063,SES-5008,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3064,2026-03-28,A. Green,R. Diaz,Brooklyn Construction Route,Night glare,CLIP-70064,SES-5030,Poor,True,True,False,Needs Review,0,Duplicate capture,Audit completed for needs review decision.
+AUD-3065,2026-04-13,C. Patel,K. Singh,Queens Night Route,Lane ambiguity,CLIP-70065,SES-5069,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3066,2026-03-25,D. Kim,O. Jackson,Queens Night Route,Night glare,CLIP-70066,SES-5009,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3067,2026-03-25,D. Kim,M. Chen,Brooklyn Construction Route,Construction detour,CLIP-70067,SES-5086,Good,False,True,False,Fail,1,Missing metadata,Audit completed for fail decision.
+AUD-3068,2026-03-27,D. Kim,S. Brown,Airport Pickup Loop,Construction detour,CLIP-70068,SES-5079,Fair,True,True,False,Needs Review,0,Duplicate capture,Audit completed for needs review decision.
+AUD-3069,2026-03-13,D. Kim,O. Jackson,Airport Pickup Loop,Lane ambiguity,CLIP-70069,SES-5058,Fair,True,True,False,Needs Review,0,Insufficient scenario value,Audit completed for needs review decision.
+AUD-3070,2026-04-06,C. Patel,S. Brown,Airport Pickup Loop,Night glare,CLIP-70070,SES-5053,Good,True,False,True,Needs Review,1,Truncated clip,Audit completed for needs review decision.
+AUD-3071,2026-04-17,C. Patel,K. Singh,Harlem Uptown Loop,Construction detour,CLIP-70071,SES-5056,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3072,2026-04-13,A. Green,R. Diaz,Midtown Dense Traffic,Cyclist interaction,CLIP-70072,SES-5001,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3073,2026-03-12,C. Patel,S. Brown,Queens Night Route,Unprotected left turn,CLIP-70073,SES-5077,Fair,False,False,False,Fail,1,Insufficient scenario value,Audit completed for fail decision.
+AUD-3074,2026-03-18,D. Kim,S. Brown,Brooklyn Construction Route,Pedestrian crossing,CLIP-70074,SES-5063,Good,True,False,False,Needs Review,1,Bad timestamp,Audit completed for needs review decision.
+AUD-3075,2026-04-22,D. Kim,M. Chen,Airport Pickup Loop,Night glare,CLIP-70075,SES-5042,Good,True,True,True,Fail,1,Duplicate capture,Audit completed for fail decision.
+AUD-3076,2026-04-07,D. Kim,M. Chen,Midtown Dense Traffic,Night glare,CLIP-70076,SES-5043,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3077,2026-04-16,A. Green,M. Chen,Queens Night Route,Cyclist interaction,CLIP-70077,SES-5078,Good,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3078,2026-03-27,B. Rivera,R. Diaz,Midtown Dense Traffic,Double-parked obstruction,CLIP-70078,SES-5099,Fair,True,True,False,Pass,0,None,Audit completed for pass decision.
+AUD-3079,2026-04-01,C. Patel,R. Diaz,Midtown Dense Traffic,Lane ambiguity,CLIP-70079,SES-5022,Good,True,True,False,Needs Review,0,Missing metadata,Audit completed for needs review decision.
